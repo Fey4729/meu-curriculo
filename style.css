@@ -1,0 +1,189 @@
+/* Reset básico */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Fonte e cor de fundo */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+
+/* Container principal */
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+
+/* Cabeçalho */
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+
+/* Lista de contatos */
+
+header ul {
+    list-style: none;
+}
+
+header li {
+    margin: 5px 0;
+}
+
+
+/* Seções */
+
+section {
+    background: #1e293b;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Efeito hover */
+
+section:hover {
+    transform: translateY(-8px);
+}
+
+
+/* Títulos */
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 5px;
+}
+
+h3 {
+    margin-top: 15px;
+    color: #f1f5f9;
+}
+
+
+/* Listas */
+
+ul {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+
+/* Links */
+
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Rodapé */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #94a3b8;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+}
+
+/* seção contato */
+
+.contato{
+text-align:center;
+margin-top:30px;
+}
+
+/* container dos botões */
+
+.botoes-contato{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+/* estilo base do botão */
+
+.btn{
+padding:12px 22px;
+border-radius:8px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+/* cores dos botões */
+
+.email{
+background:#ef4444;
+}
+
+.whatsapp{
+background:#22c55e;
+}
+
+.linkedin{
+background:#0ea5e9;
+}
+
+.github{
+background:#334155;
+}
+
+/* efeito hover */
+
+.btn:hover{
+transform:scale(1.05);
+opacity:0.9;
+}
+
